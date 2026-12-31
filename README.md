@@ -23,5 +23,5 @@ My Daily Tasks is a responsive Todo Application.
 irfaneconomist2010-alt
 
 ## GitHub Repository
-https://github.com/irfaneconomist2010-alt/todo-application
+https://github.com/irfaneconomist2010-alt/to-do-application
 
